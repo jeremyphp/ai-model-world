@@ -2,6 +2,76 @@
  {
   "newModels": [
    {
+    "id": "alibaba/qwen2.5-72b-instruct",
+    "name": "Qwen2.5 72B Instruct",
+    "slug": "alibaba-qwen2-5-72b-instruct",
+    "vendorZh": "阿里通义"
+   },
+   {
+    "id": "bytedance-seed/seed-translation",
+    "name": "Seed Translation",
+    "slug": "bytedance-seed-seed-translation",
+    "vendorZh": "字节豆包"
+   },
+   {
+    "id": "liquid/lfm2.5-24b-a2b",
+    "name": "LFM2.5 24B A2B",
+    "slug": "liquid-lfm2-5-24b-a2b",
+    "vendorZh": "Liquid AI"
+   },
+   {
+    "id": "tencent/hy-mt3-1.8b",
+    "name": "Hy-MT3-1.8B",
+    "slug": "tencent-hy-mt3-1-8b",
+    "vendorZh": "腾讯混元"
+   },
+   {
+    "id": "tencent/hy-mt3-30b-a3b",
+    "name": "Hy-MT3-30B-A3B",
+    "slug": "tencent-hy-mt3-30b-a3b",
+    "vendorZh": "腾讯混元"
+   },
+   {
+    "id": "tencent/hy-mt3-7b",
+    "name": "Hy-MT3-7B",
+    "slug": "tencent-hy-mt3-7b",
+    "vendorZh": "腾讯混元"
+   },
+   {
+    "id": "tngtech/deepseek-tng-r1t2-chimera",
+    "name": "DeepSeek R1T2 Chimera",
+    "slug": "tngtech-deepseek-tng-r1t2-chimera",
+    "vendorZh": "Tngtech"
+   }
+  ],
+  "retired": [
+   {
+    "id": "alibaba/qwen-2.5-72b-instruct",
+    "name": "Qwen 2.5 72B Instruct",
+    "slug": "alibaba-qwen-2-5-72b-instruct",
+    "vendorZh": "阿里通义"
+   },
+   {
+    "id": "liquid/lfm-2.5-24b-a2b",
+    "name": "LFM 2.5 24B A2B",
+    "slug": "liquid-lfm-2-5-24b-a2b",
+    "vendorZh": "Liquid AI"
+   }
+  ],
+  "newVendors": [
+   {
+    "id": "tngtech",
+    "nameZh": "Tngtech"
+   }
+  ],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-11-28T21:19:23.247Z",
+  "summary": "**新模型（7）**\n- Qwen2.5 72B Instruct · 阿里通义\n- Seed Translation · 字节豆包\n- LFM2.5 24B A2B · Liquid AI\n- Hy-MT3-1.8B · 腾讯混元\n- Hy-MT3-30B-A3B · 腾讯混元\n- Hy-MT3-7B · 腾讯混元\n- DeepSeek R1T2 Chimera · Tngtech\n**退役（2）**\n- Qwen 2.5 72B Instruct · 阿里通义\n- LFM 2.5 24B A2B · Liquid AI\n**新厂商（1）**\n- Tngtech"
+ },
+ {
+  "newModels": [
+   {
     "id": "mindlab/macaron-v1.1-venti",
     "name": "Macaron V1.1 Venti",
     "slug": "mindlab-macaron-v1-1-venti",
