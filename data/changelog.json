@@ -2,6 +2,39 @@
  {
   "newModels": [
    {
+    "id": "microsoft/phi-4-mini-reasoning",
+    "name": "Phi-4-mini-reasoning",
+    "slug": "microsoft-phi-4-mini-reasoning",
+    "vendorZh": "微软"
+   },
+   {
+    "id": "microsoft/phi-4-reasoning",
+    "name": "Phi-4-reasoning",
+    "slug": "microsoft-phi-4-reasoning",
+    "vendorZh": "微软"
+   },
+   {
+    "id": "moondream/moondream3.1-9b-a2b",
+    "name": "Moondream 3.1",
+    "slug": "moondream-moondream3-1-9b-a2b",
+    "vendorZh": "Moondream"
+   }
+  ],
+  "retired": [],
+  "newVendors": [
+   {
+    "id": "moondream",
+    "nameZh": "Moondream"
+   }
+  ],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-11-29T21:27:59.204Z",
+  "summary": "**新模型（3）**\n- Phi-4-mini-reasoning · 微软\n- Phi-4-reasoning · 微软\n- Moondream 3.1 · Moondream\n**新厂商（1）**\n- Moondream"
+ },
+ {
+  "newModels": [
+   {
     "id": "alibaba/qwen2.5-72b-instruct",
     "name": "Qwen2.5 72B Instruct",
     "slug": "alibaba-qwen2-5-72b-instruct",
