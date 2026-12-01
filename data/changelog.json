@@ -2,6 +2,72 @@
  {
   "newModels": [
    {
+    "id": "inclusionai/ling-3.2-air",
+    "name": "Ling 3.2 AIR",
+    "slug": "inclusionai-ling-3-2-air",
+    "vendorZh": "蚂蚁百灵"
+   },
+   {
+    "id": "ovh/olala-mini-7a1b",
+    "name": "Olala mini 7A1B",
+    "slug": "ovh-olala-mini-7a1b",
+    "vendorZh": "OVH"
+   },
+   {
+    "id": "radixark/daisyrose-27b",
+    "name": "DaisyRose-27B",
+    "slug": "radixark-daisyrose-27b",
+    "vendorZh": "Radixark"
+   },
+   {
+    "id": "stepfun/step-5",
+    "name": "Step 5",
+    "slug": "stepfun-step-5",
+    "vendorZh": "阶跃星辰"
+   }
+  ],
+  "retired": [],
+  "newVendors": [
+   {
+    "id": "ovh",
+    "nameZh": "OVH"
+   },
+   {
+    "id": "radixark",
+    "nameZh": "Radixark"
+   }
+  ],
+  "flagships": [
+   {
+    "vendorId": "stepfun",
+    "vendorZh": "阶跃星辰",
+    "before": "Step 5 Preview",
+    "after": "Step 5",
+    "slug": "stepfun-step-5"
+   },
+   {
+    "vendorId": "inclusionai",
+    "vendorZh": "蚂蚁百灵",
+    "before": "LingSante 3.1 Air VL",
+    "after": "Ling 3.2 AIR",
+    "slug": "inclusionai-ling-3-2-air"
+   }
+  ],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "GPT-6 Astra Healthcare",
+    "after": "Step 5",
+    "slug": "stepfun-step-5"
+   }
+  ],
+  "date": "2026-12-01T04:13:16.503Z",
+  "summary": "**新模型（4）**\n- Ling 3.2 AIR · 蚂蚁百灵\n- Olala mini 7A1B · OVH\n- DaisyRose-27B · Radixark\n- Step 5 · 阶跃星辰\n**新厂商（2）**\n- OVH\n- Radixark\n**门面换代（2）**\n- 阶跃星辰：Step 5 Preview → Step 5\n- 蚂蚁百灵：LingSante 3.1 Air VL → Ling 3.2 AIR\n**冠军易主（1）**\n- 最新发布：GPT-6 Astra Healthcare → Step 5"
+ },
+ {
+  "newModels": [
+   {
     "id": "microsoft/phi-4-mini-reasoning",
     "name": "Phi-4-mini-reasoning",
     "slug": "microsoft-phi-4-mini-reasoning",
