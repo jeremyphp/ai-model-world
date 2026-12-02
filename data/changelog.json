@@ -2,6 +2,81 @@
  {
   "newModels": [
    {
+    "id": "alibaba/qwen3.5-omni-flash",
+    "name": "Qwen3.5 Omni Flash",
+    "slug": "alibaba-qwen3-5-omni-flash",
+    "vendorZh": "阿里通义"
+   },
+   {
+    "id": "alibaba/qwen3.5-omni-plus",
+    "name": "Qwen3.5 Omni Plus",
+    "slug": "alibaba-qwen3-5-omni-plus",
+    "vendorZh": "阿里通义"
+   },
+   {
+    "id": "amazon/ergo-1.0",
+    "name": "Ergo 1.0",
+    "slug": "amazon-ergo-1-0",
+    "vendorZh": "亚马逊"
+   },
+   {
+    "id": "nvidia/cosmos-reason2-8b",
+    "name": "Cosmos Reason2 8B",
+    "slug": "nvidia-cosmos-reason2-8b",
+    "vendorZh": "英伟达"
+   },
+   {
+    "id": "nvidia/ising-calibration-1.5-31b",
+    "name": "Ising Calibration 1.5 31B",
+    "slug": "nvidia-ising-calibration-1-5-31b",
+    "vendorZh": "英伟达"
+   },
+   {
+    "id": "nvidia/nemotron-3.5-bolt-e4b",
+    "name": "Nemotron 3.5 Bolt E4B",
+    "slug": "nvidia-nemotron-3-5-bolt-e4b",
+    "vendorZh": "英伟达"
+   },
+   {
+    "id": "nvidia/riva-translate-4b-instruct-v2",
+    "name": "Riva Translate 4B Instruct v2",
+    "slug": "nvidia-riva-translate-4b-instruct-v2",
+    "vendorZh": "英伟达"
+   }
+  ],
+  "retired": [
+   {
+    "id": "reflection/beam-free",
+    "name": "Beam Free",
+    "slug": "reflection-beam-free",
+    "vendorZh": "Reflection"
+   }
+  ],
+  "newVendors": [],
+  "flagships": [
+   {
+    "vendorId": "amazon",
+    "vendorZh": "亚马逊",
+    "before": "Nova 2 Lite",
+    "after": "Ergo 1.0",
+    "slug": "amazon-ergo-1-0"
+   }
+  ],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "Step 5",
+    "after": "Ergo 1.0",
+    "slug": "amazon-ergo-1-0"
+   }
+  ],
+  "date": "2026-12-02T11:59:13.949Z",
+  "summary": "**新模型（7）**\n- Qwen3.5 Omni Flash · 阿里通义\n- Qwen3.5 Omni Plus · 阿里通义\n- Ergo 1.0 · 亚马逊\n- Cosmos Reason2 8B · 英伟达\n- Ising Calibration 1.5 31B · 英伟达\n- Nemotron 3.5 Bolt E4B · 英伟达\n- Riva Translate 4B Instruct v2 · 英伟达\n**退役（1）**\n- Beam Free · Reflection\n**门面换代（1）**\n- 亚马逊：Nova 2 Lite → Ergo 1.0\n**冠军易主（1）**\n- 最新发布：Step 5 → Ergo 1.0"
+ },
+ {
+  "newModels": [
+   {
     "id": "inclusionai/ling-3.2-air",
     "name": "Ling 3.2 AIR",
     "slug": "inclusionai-ling-3-2-air",
