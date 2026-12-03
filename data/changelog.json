@@ -2,6 +2,38 @@
  {
   "newModels": [
    {
+    "id": "minimax/minimax-m4",
+    "name": "MiniMax-M4",
+    "slug": "minimax-minimax-m4",
+    "vendorZh": "MiniMax"
+   }
+  ],
+  "retired": [],
+  "newVendors": [],
+  "flagships": [
+   {
+    "vendorId": "minimax",
+    "vendorZh": "MiniMax",
+    "before": "MiniMax-M3",
+    "after": "MiniMax-M4",
+    "slug": "minimax-minimax-m4"
+   }
+  ],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "Ergo 1.0",
+    "after": "MiniMax-M4",
+    "slug": "minimax-minimax-m4"
+   }
+  ],
+  "date": "2026-12-03T16:05:22.557Z",
+  "summary": "**新模型（1）**\n- MiniMax-M4 · MiniMax\n**门面换代（1）**\n- MiniMax：MiniMax-M3 → MiniMax-M4\n**冠军易主（1）**\n- 最新发布：Ergo 1.0 → MiniMax-M4"
+ },
+ {
+  "newModels": [
+   {
     "id": "alibaba/qwen3.5-omni-flash",
     "name": "Qwen3.5 Omni Flash",
     "slug": "alibaba-qwen3-5-omni-flash",
