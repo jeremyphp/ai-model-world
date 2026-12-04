@@ -2,6 +2,22 @@
  {
   "newModels": [
    {
+    "id": "anthropic/claude-mythos-5.2",
+    "name": "Claude Mythos 5.2",
+    "slug": "anthropic-claude-mythos-5-2",
+    "vendorZh": "Anthropic"
+   }
+  ],
+  "retired": [],
+  "newVendors": [],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-12-04T21:39:45.142Z",
+  "summary": "**新模型（1）**\n- Claude Mythos 5.2 · Anthropic"
+ },
+ {
+  "newModels": [
+   {
     "id": "alibaba/qwen4-35b-a3b",
     "name": "Qwen4 35B A3B",
     "slug": "alibaba-qwen4-35b-a3b",
