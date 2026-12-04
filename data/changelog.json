@@ -2,6 +2,41 @@
  {
   "newModels": [
    {
+    "id": "alibaba/qwen4-35b-a3b",
+    "name": "Qwen4 35B A3B",
+    "slug": "alibaba-qwen4-35b-a3b",
+    "vendorZh": "阿里通义"
+   },
+   {
+    "id": "subquadratic/subq-savant-1.4",
+    "name": "SubQ Savant 1.4",
+    "slug": "subquadratic-subq-savant-1-4",
+    "vendorZh": "Subquadratic"
+   }
+  ],
+  "retired": [],
+  "newVendors": [
+   {
+    "id": "subquadratic",
+    "nameZh": "Subquadratic"
+   }
+  ],
+  "flagships": [],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "MiniMax-M4",
+    "after": "Qwen4 35B A3B",
+    "slug": "alibaba-qwen4-35b-a3b"
+   }
+  ],
+  "date": "2026-12-04T13:37:48.491Z",
+  "summary": "**新模型（2）**\n- Qwen4 35B A3B · 阿里通义\n- SubQ Savant 1.4 · Subquadratic\n**新厂商（1）**\n- Subquadratic\n**冠军易主（1）**\n- 最新发布：MiniMax-M4 → Qwen4 35B A3B"
+ },
+ {
+  "newModels": [
+   {
     "id": "minimax/minimax-m4",
     "name": "MiniMax-M4",
     "slug": "minimax-minimax-m4",
