@@ -1,5 +1,27 @@
 [
  {
+  "newModels": [],
+  "retired": [
+   {
+    "id": "openai/gpt-3.5-turbo-0613",
+    "name": "GPT 3.5 Turbo 0613",
+    "slug": "openai-gpt-3-5-turbo-0613",
+    "vendorZh": "OpenAI"
+   },
+   {
+    "id": "openai/gpt-3.5-turbo-16k",
+    "name": "GPT 3.5 Turbo 16K",
+    "slug": "openai-gpt-3-5-turbo-16k",
+    "vendorZh": "OpenAI"
+   }
+  ],
+  "newVendors": [],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-12-05T21:30:25.576Z",
+  "summary": "**退役（2）**\n- GPT 3.5 Turbo 0613 · OpenAI\n- GPT 3.5 Turbo 16K · OpenAI"
+ },
+ {
   "newModels": [
    {
     "id": "stealth/tinsel-alpha",
