@@ -2,6 +2,39 @@
  {
   "newModels": [
    {
+    "id": "stealth/tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "slug": "stealth-tinsel-alpha",
+    "vendorZh": "Stealth"
+   },
+   {
+    "id": "substrate-ai/orion-plus",
+    "name": "Orion Plus",
+    "slug": "substrate-ai-orion-plus",
+    "vendorZh": "Substrate AI"
+   },
+   {
+    "id": "substrate-ai/orion-pro",
+    "name": "Orion Pro",
+    "slug": "substrate-ai-orion-pro",
+    "vendorZh": "Substrate AI"
+   }
+  ],
+  "retired": [],
+  "newVendors": [
+   {
+    "id": "substrate-ai",
+    "nameZh": "Substrate AI"
+   }
+  ],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-12-05T09:46:53.549Z",
+  "summary": "**新模型（3）**\n- Tinsel Alpha · Stealth\n- Orion Plus · Substrate AI\n- Orion Pro · Substrate AI\n**新厂商（1）**\n- Substrate AI"
+ },
+ {
+  "newModels": [
+   {
     "id": "anthropic/claude-mythos-5.2",
     "name": "Claude Mythos 5.2",
     "slug": "anthropic-claude-mythos-5-2",
