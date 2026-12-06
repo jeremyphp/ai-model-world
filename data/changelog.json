@@ -1,5 +1,36 @@
 [
  {
+  "newModels": [
+   {
+    "id": "liquid/lfm3-1.7b",
+    "name": "LFM3-1.7B",
+    "slug": "liquid-lfm3-1-7b",
+    "vendorZh": "Liquid AI"
+   }
+  ],
+  "retired": [
+   {
+    "id": "liquid/lfm-3-1.7b",
+    "name": "LFM 3 1.7B",
+    "slug": "liquid-lfm-3-1-7b",
+    "vendorZh": "Liquid AI"
+   }
+  ],
+  "newVendors": [],
+  "flagships": [
+   {
+    "vendorId": "liquid",
+    "vendorZh": "Liquid AI",
+    "before": "LFM 3 1.7B",
+    "after": "LFM3-1.7B",
+    "slug": "liquid-lfm3-1-7b"
+   }
+  ],
+  "champions": [],
+  "date": "2026-12-06T21:29:51.431Z",
+  "summary": "**新模型（1）**\n- LFM3-1.7B · Liquid AI\n**退役（1）**\n- LFM 3 1.7B · Liquid AI\n**门面换代（1）**\n- Liquid AI：LFM 3 1.7B → LFM3-1.7B"
+ },
+ {
   "newModels": [],
   "retired": [
    {
