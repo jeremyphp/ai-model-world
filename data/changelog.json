@@ -2,6 +2,34 @@
  {
   "newModels": [
    {
+    "id": "gnani/evon-v3.5",
+    "name": "Evon v3.5",
+    "slug": "gnani-evon-v3-5",
+    "vendorZh": "Gnani AI"
+   }
+  ],
+  "retired": [
+   {
+    "id": "amazon/nova-premier-v1",
+    "name": "Nova Premier V1",
+    "slug": "amazon-nova-premier-v1",
+    "vendorZh": "亚马逊"
+   }
+  ],
+  "newVendors": [
+   {
+    "id": "gnani",
+    "nameZh": "Gnani AI"
+   }
+  ],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-12-08T03:10:51.441Z",
+  "summary": "**新模型（1）**\n- Evon v3.5 · Gnani AI\n**退役（1）**\n- Nova Premier V1 · 亚马逊\n**新厂商（1）**\n- Gnani AI"
+ },
+ {
+  "newModels": [
+   {
     "id": "liquid/lfm3-1.7b",
     "name": "LFM3-1.7B",
     "slug": "liquid-lfm3-1-7b",
