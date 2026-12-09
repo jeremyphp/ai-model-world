@@ -2,6 +2,43 @@
  {
   "newModels": [
    {
+    "id": "google/gemini-nano-banana-3",
+    "name": "Gemini Nano Banana 3",
+    "slug": "google-gemini-nano-banana-3",
+    "vendorZh": "谷歌"
+   },
+   {
+    "id": "meta/muse-ember-1.1",
+    "name": "Muse Ember 1.1",
+    "slug": "meta-muse-ember-1-1",
+    "vendorZh": "Meta"
+   }
+  ],
+  "retired": [
+   {
+    "id": "stealth/tinsel-alpha",
+    "name": "Tinsel Alpha",
+    "slug": "stealth-tinsel-alpha",
+    "vendorZh": "Stealth"
+   }
+  ],
+  "newVendors": [],
+  "flagships": [],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "Qwen4 35B-A3B",
+    "after": "Gemini Nano Banana 3",
+    "slug": "google-gemini-nano-banana-3"
+   }
+  ],
+  "date": "2026-12-09T00:19:06.272Z",
+  "summary": "**新模型（2）**\n- Gemini Nano Banana 3 · 谷歌\n- Muse Ember 1.1 · Meta\n**退役（1）**\n- Tinsel Alpha · Stealth\n**冠军易主（1）**\n- 最新发布：Qwen4 35B-A3B → Gemini Nano Banana 3"
+ },
+ {
+  "newModels": [
+   {
     "id": "gnani/evon-v3.5",
     "name": "Evon v3.5",
     "slug": "gnani-evon-v3-5",
