@@ -2,6 +2,49 @@
  {
   "newModels": [
    {
+    "id": "inclusionai/ling-2.6-flash",
+    "name": "Ling 2.6 Flash",
+    "slug": "inclusionai-ling-2-6-flash",
+    "vendorZh": "蚂蚁百灵"
+   },
+   {
+    "id": "inclusionai/ring-2.6-1t",
+    "name": "Ring 2.6 1T",
+    "slug": "inclusionai-ring-2-6-1t",
+    "vendorZh": "蚂蚁百灵"
+   },
+   {
+    "id": "recursive/flint-v1.1",
+    "name": "Flint 1.1",
+    "slug": "recursive-flint-v1-1",
+    "vendorZh": "Recursive"
+   }
+  ],
+  "retired": [],
+  "newVendors": [],
+  "flagships": [
+   {
+    "vendorId": "inclusionai",
+    "vendorZh": "蚂蚁百灵",
+    "before": "Ling 3.2 AIR",
+    "after": "Ring 2.6 1T",
+    "slug": "inclusionai-ring-2-6-1t"
+   },
+   {
+    "vendorId": "recursive",
+    "vendorZh": "Recursive",
+    "before": "Flint",
+    "after": "Flint 1.1",
+    "slug": "recursive-flint-v1-1"
+   }
+  ],
+  "champions": [],
+  "date": "2026-12-11T06:48:16.338Z",
+  "summary": "**新模型（3）**\n- Ling 2.6 Flash · 蚂蚁百灵\n- Ring 2.6 1T · 蚂蚁百灵\n- Flint 1.1 · Recursive\n**门面换代（2）**\n- 蚂蚁百灵：Ling 3.2 AIR → Ring 2.6 1T\n- Recursive：Flint → Flint 1.1"
+ },
+ {
+  "newModels": [
+   {
     "id": "google/gemini-nano-banana-3",
     "name": "Gemini Nano Banana 3",
     "slug": "google-gemini-nano-banana-3",
