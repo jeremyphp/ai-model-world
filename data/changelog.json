@@ -2,6 +2,65 @@
  {
   "newModels": [
    {
+    "id": "openai/gpt-6.3-astra",
+    "name": "GPT-6.3 Astra",
+    "slug": "openai-gpt-6-3-astra",
+    "vendorZh": "OpenAI"
+   },
+   {
+    "id": "thinkingmachines/inkling-2-mini-base",
+    "name": "Inkling 2 Mini Base",
+    "slug": "thinkingmachines-inkling-2-mini-base",
+    "vendorZh": "Thinking Machines"
+   }
+  ],
+  "retired": [],
+  "newVendors": [],
+  "flagships": [
+   {
+    "vendorId": "zhipuai",
+    "vendorZh": "智谱",
+    "before": "GLM-5.4",
+    "after": "GLM 5.3 Prime",
+    "slug": "zhipuai-glm-5-3-prime"
+   },
+   {
+    "vendorId": "openai",
+    "vendorZh": "OpenAI",
+    "before": "GPT-6 Astra Healthcare",
+    "after": "GPT-6.3 Astra",
+    "slug": "openai-gpt-6-3-astra"
+   },
+   {
+    "vendorId": "thinkingmachines",
+    "vendorZh": "Thinking Machines",
+    "before": "Inkling 2 Mini",
+    "after": "Inkling 2 Mini Base",
+    "slug": "thinkingmachines-inkling-2-mini-base"
+   }
+  ],
+  "champions": [
+   {
+    "key": "value",
+    "label": "最划算",
+    "before": "Claude Haiku 5.5",
+    "after": "Muse Ember 1.1",
+    "slug": "meta-muse-ember-1-1"
+   },
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "Gemini Nano Banana 3",
+    "after": "GPT-6.3 Astra",
+    "slug": "openai-gpt-6-3-astra"
+   }
+  ],
+  "date": "2026-12-12T06:46:04.655Z",
+  "summary": "**新模型（2）**\n- GPT-6.3 Astra · OpenAI\n- Inkling 2 Mini Base · Thinking Machines\n**门面换代（3）**\n- 智谱：GLM-5.4 → GLM 5.3 Prime\n- OpenAI：GPT-6 Astra Healthcare → GPT-6.3 Astra\n- Thinking Machines：Inkling 2 Mini → Inkling 2 Mini Base\n**冠军易主（2）**\n- 最划算：Claude Haiku 5.5 → Muse Ember 1.1\n- 最新发布：Gemini Nano Banana 3 → GPT-6.3 Astra"
+ },
+ {
+  "newModels": [
+   {
     "id": "inclusionai/ling-2.6-flash",
     "name": "Ling 2.6 Flash",
     "slug": "inclusionai-ling-2-6-flash",
