@@ -2,6 +2,42 @@
  {
   "newModels": [
    {
+    "id": "openai/gpt-6-luna-healthcare",
+    "name": "GPT-6 Luna Healthcare",
+    "slug": "openai-gpt-6-luna-healthcare",
+    "vendorZh": "OpenAI"
+   },
+   {
+    "id": "openai/gpt-6.1-terra-healthcare",
+    "name": "GPT-6.1 Terra Healthcare",
+    "slug": "openai-gpt-6-1-terra-healthcare",
+    "vendorZh": "OpenAI"
+   },
+   {
+    "id": "openai/gpt-6.3-astra-healthcare",
+    "name": "GPT-6.3 Astra Healthcare",
+    "slug": "openai-gpt-6-3-astra-healthcare",
+    "vendorZh": "OpenAI"
+   }
+  ],
+  "retired": [],
+  "newVendors": [],
+  "flagships": [],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "GPT-6.3 Astra",
+    "after": "GPT-6 Luna Healthcare",
+    "slug": "openai-gpt-6-luna-healthcare"
+   }
+  ],
+  "date": "2026-12-13T05:23:20.653Z",
+  "summary": "**新模型（3）**\n- GPT-6 Luna Healthcare · OpenAI\n- GPT-6.1 Terra Healthcare · OpenAI\n- GPT-6.3 Astra Healthcare · OpenAI\n**冠军易主（1）**\n- 最新发布：GPT-6.3 Astra → GPT-6 Luna Healthcare"
+ },
+ {
+  "newModels": [
+   {
     "id": "openai/gpt-6.3-astra",
     "name": "GPT-6.3 Astra",
     "slug": "openai-gpt-6-3-astra",
