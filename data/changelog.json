@@ -2,6 +2,44 @@
  {
   "newModels": [
    {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "slug": "deepseek-deepseek-v4-1-flash-1214",
+    "vendorZh": "深度求索"
+   },
+   {
+    "id": "minimax/minimax-m4-highspeed",
+    "name": "MiniMax-M4-Highspeed",
+    "slug": "minimax-minimax-m4-highspeed",
+    "vendorZh": "MiniMax"
+   }
+  ],
+  "retired": [],
+  "newVendors": [],
+  "flagships": [
+   {
+    "vendorId": "minimax",
+    "vendorZh": "MiniMax",
+    "before": "MiniMax-M4",
+    "after": "MiniMax-M4-Highspeed",
+    "slug": "minimax-minimax-m4-highspeed"
+   }
+  ],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "GPT-6 Luna Healthcare",
+    "after": "DeepSeek V4.1 Flash 1214",
+    "slug": "deepseek-deepseek-v4-1-flash-1214"
+   }
+  ],
+  "date": "2026-12-15T10:59:35.730Z",
+  "summary": "**新模型（2）**\n- DeepSeek V4.1 Flash 1214 · 深度求索\n- MiniMax-M4-Highspeed · MiniMax\n**门面换代（1）**\n- MiniMax：MiniMax-M4 → MiniMax-M4-Highspeed\n**冠军易主（1）**\n- 最新发布：GPT-6 Luna Healthcare → DeepSeek V4.1 Flash 1214"
+ },
+ {
+  "newModels": [
+   {
     "id": "openai/gpt-6-luna-healthcare",
     "name": "GPT-6 Luna Healthcare",
     "slug": "openai-gpt-6-luna-healthcare",
