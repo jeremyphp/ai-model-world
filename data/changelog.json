@@ -2,6 +2,63 @@
  {
   "newModels": [
    {
+    "id": "bytedance-seed/seed-2.2-turbo",
+    "name": "Seed 2.2 Turbo",
+    "slug": "bytedance-seed-seed-2-2-turbo",
+    "vendorZh": "字节豆包"
+   },
+   {
+    "id": "google/lyria-4",
+    "name": "Lyria 4",
+    "slug": "google-lyria-4",
+    "vendorZh": "谷歌"
+   },
+   {
+    "id": "microsoft/mai-thinking-1",
+    "name": "MAI-Thinking-1",
+    "slug": "microsoft-mai-thinking-1",
+    "vendorZh": "微软"
+   },
+   {
+    "id": "sakana/fugu-max-v2",
+    "name": "Fugu Max v2",
+    "slug": "sakana-fugu-max-v2",
+    "vendorZh": "Sakana AI"
+   }
+  ],
+  "retired": [],
+  "newVendors": [],
+  "flagships": [
+   {
+    "vendorId": "sakana",
+    "vendorZh": "Sakana AI",
+    "before": "Fugu Ultra v2",
+    "after": "Fugu Max v2",
+    "slug": "sakana-fugu-max-v2"
+   }
+  ],
+  "champions": [
+   {
+    "key": "smart",
+    "label": "最聪明",
+    "before": "Claude Fable 5.2",
+    "after": "GPT-6.3 Astra",
+    "slug": "openai-gpt-6-3-astra"
+   },
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "DeepSeek V4.1 Flash 1214",
+    "after": "Seed 2.2 Turbo",
+    "slug": "bytedance-seed-seed-2-2-turbo"
+   }
+  ],
+  "date": "2026-12-16T06:48:12.877Z",
+  "summary": "**新模型（4）**\n- Seed 2.2 Turbo · 字节豆包\n- Lyria 4 · 谷歌\n- MAI-Thinking-1 · 微软\n- Fugu Max v2 · Sakana AI\n**门面换代（1）**\n- Sakana AI：Fugu Ultra v2 → Fugu Max v2\n**冠军易主（2）**\n- 最聪明：Claude Fable 5.2 → GPT-6.3 Astra\n- 最新发布：DeepSeek V4.1 Flash 1214 → Seed 2.2 Turbo"
+ },
+ {
+  "newModels": [
+   {
     "id": "deepseek/deepseek-v4.1-flash-1214",
     "name": "DeepSeek V4.1 Flash 1214",
     "slug": "deepseek-deepseek-v4-1-flash-1214",
