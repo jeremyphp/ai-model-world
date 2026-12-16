@@ -2,6 +2,37 @@
  {
   "newModels": [
    {
+    "id": "juice/juice-1",
+    "name": "Juice 1",
+    "slug": "juice-juice-1",
+    "vendorZh": "Juice"
+   },
+   {
+    "id": "magicpath/juice-1",
+    "name": "Juice 1",
+    "slug": "magicpath-juice-1",
+    "vendorZh": "Magicpath"
+   }
+  ],
+  "retired": [],
+  "newVendors": [
+   {
+    "id": "juice",
+    "nameZh": "Juice"
+   },
+   {
+    "id": "magicpath",
+    "nameZh": "Magicpath"
+   }
+  ],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-12-16T21:56:11.894Z",
+  "summary": "**新模型（2）**\n- Juice 1 · Juice\n- Juice 1 · Magicpath\n**新厂商（2）**\n- Juice\n- Magicpath"
+ },
+ {
+  "newModels": [
+   {
     "id": "bytedance-seed/seed-2.2-turbo",
     "name": "Seed 2.2 Turbo",
     "slug": "bytedance-seed-seed-2-2-turbo",
