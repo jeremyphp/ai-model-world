@@ -1285,7 +1285,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-16T21:56:11.894Z",
+  "generatedAt": "2026-12-17T07:45:57.226Z",
   "models": [
     {
       "benchmarks": {
@@ -2530,7 +2530,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1363.5,
+          "score": 1363.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -2538,7 +2538,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1226.7,
+          "score": 1226.6,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -9296,7 +9296,7 @@
         "totalB": 403.4
       },
       "pricing": {
-        "cachedInputPerMTok": 0.12,
+        "cachedInputPerMTok": 0.22,
         "inputPerMTok": 0.6,
         "outputPerMTok": 3.6
       },
@@ -11207,7 +11207,7 @@
         "totalB": 35.95
       },
       "pricing": {
-        "cachedInputPerMTok": 0.105,
+        "cachedInputPerMTok": 0.108,
         "inputPerMTok": 0.375,
         "outputPerMTok": 2.25
       },
@@ -13343,7 +13343,7 @@
         "totalB": 180
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03,
+        "cachedInputPerMTok": 0.05,
         "inputPerMTok": 0.15,
         "outputPerMTok": 0.5
       },
@@ -39914,7 +39914,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.044,
         "inputPerMTok": 1.32,
-        "outputPerMTok": 3.8
+        "outputPerMTok": 3.96
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -41158,8 +41158,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.006,
-        "inputPerMTok": 0.204,
-        "outputPerMTok": 0.67706
+        "inputPerMTok": 0.24,
+        "outputPerMTok": 0.698
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -42827,7 +42827,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1291.6,
+          "score": 1291.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -42835,7 +42835,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1148,
+          "score": 1148.1,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -46047,7 +46047,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1391.1,
+          "score": 1391,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -46140,7 +46140,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1391.1,
+          "score": 1391,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -46667,7 +46667,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1256.3,
+          "score": 1256,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -46760,7 +46760,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1256.3,
+          "score": 1256,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -47068,7 +47068,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1312.8,
+          "score": 1312.9,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -47076,7 +47076,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1249.1,
+          "score": 1249.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52080,7 +52080,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1416.2,
+          "score": 1416.5,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52088,7 +52088,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1304.9,
+          "score": 1303.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52169,7 +52169,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1480.4,
+          "score": 1470.5,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52177,7 +52177,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1355.5,
+          "score": 1340.9,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52260,7 +52260,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1487.7,
+          "score": 1488.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52268,7 +52268,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1513.6,
+          "score": 1513.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52349,7 +52349,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1510.3,
+          "score": 1507.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52357,7 +52357,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1540.6,
+          "score": 1539.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52365,7 +52365,7 @@
         {
           "attribution": "third-party",
           "league": "arena_video_edit",
-          "score": 1395.6,
+          "score": 1390.7,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52448,7 +52448,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1466.1,
+          "score": 1468.9,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52456,7 +52456,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1510.8,
+          "score": 1511.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -52464,7 +52464,7 @@
         {
           "attribution": "third-party",
           "league": "arena_video_edit",
-          "score": 1380.5,
+          "score": 1383.8,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -53443,9 +53443,9 @@
         "totalB": 25.81
       },
       "pricing": {
-        "cachedInputPerMTok": 0.03825,
-        "inputPerMTok": 0.0765,
-        "outputPerMTok": 0.2295
+        "cachedInputPerMTok": 0.045,
+        "inputPerMTok": 0.09,
+        "outputPerMTok": 0.27
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -54196,7 +54196,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1386.2,
+          "score": 1386.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54204,7 +54204,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1361.1,
+          "score": 1361.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54280,7 +54280,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1388.6,
+          "score": 1388.8,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -54288,7 +54288,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1362.3,
+          "score": 1362.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -57565,8 +57565,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 4,
-        "outputPerMTok": 22
+        "inputPerMTok": 3.2,
+        "outputPerMTok": 17.6
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -64247,7 +64247,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1495.4,
+          "score": 1493.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -64255,7 +64255,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1456.3,
+          "score": 1455,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -64263,7 +64263,7 @@
         {
           "attribution": "third-party",
           "league": "arena_video_edit",
-          "score": 1378.4,
+          "score": 1389.9,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -67765,8 +67765,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": null,
-        "inputPerMTok": 0.32199,
-        "outputPerMTok": 0.42932
+        "inputPerMTok": 0.32112,
+        "outputPerMTok": 0.42816
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -71625,7 +71625,7 @@
         "totalB": 12.25
       },
       "pricing": {
-        "cachedInputPerMTok": 0.015,
+        "cachedInputPerMTok": 0.1587,
         "inputPerMTok": 0.029,
         "outputPerMTok": 0.03
       },
@@ -78379,9 +78379,9 @@
         "totalB": 560.52
       },
       "pricing": {
-        "cachedInputPerMTok": 0.1,
-        "inputPerMTok": 0.5,
-        "outputPerMTok": 2.2
+        "cachedInputPerMTok": 0.06,
+        "inputPerMTok": 0.3,
+        "outputPerMTok": 1.2
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -97819,7 +97819,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1367.5,
+          "score": 1367.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -97908,7 +97908,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1460.8,
+          "score": 1460.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -97916,7 +97916,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1380.8,
+          "score": 1380.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -98005,7 +98005,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1398.8,
+          "score": 1399.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -98094,7 +98094,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_image",
-          "score": 1429,
+          "score": 1428.5,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -102579,7 +102579,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.04,
-        "inputPerMTok": 0.3,
+        "inputPerMTok": 0.26,
         "outputPerMTok": 1
       },
       "provenance": {
@@ -113736,7 +113736,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1328,
+          "score": 1328.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -113819,7 +113819,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1419.1,
+          "score": 1419.3,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -113902,7 +113902,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_edit",
-          "score": 1328,
+          "score": 1328.4,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -113986,7 +113986,7 @@
         {
           "attribution": "third-party",
           "league": "arena_image_to_video",
-          "score": 1453,
+          "score": 1455.2,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -113994,7 +113994,7 @@
         {
           "attribution": "third-party",
           "league": "arena_text_to_video",
-          "score": 1487.4,
+          "score": 1487.5,
           "source": "lmarena",
           "sourceUrl": "https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset",
           "unit": "elo"
@@ -119604,43 +119604,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
       "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 351 行；去重后 445 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
       "note": "请求 370 个开源模型，成功 369，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
-      "note": "7576 条（对话类 5190 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "note": "7585 条（对话类 5191 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
-      "note": "7/7 个分榜，共 362 条 Arena 分",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "note": "7/7 个分榜，共 367 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
-      "note": "models.json 703 条；api.json 330 provider / 10175 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "note": "models.json 703 条；api.json 330 provider / 10184 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
-      "note": "473 条；已剔除 artificial_analysis 229 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "note": "472 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -119649,8 +119649,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-16T21:56:11.894Z",
-      "note": "543 条（language 324 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "note": "546 条（language 324 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
