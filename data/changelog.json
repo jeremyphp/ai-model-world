@@ -2,6 +2,47 @@
  {
   "newModels": [
    {
+    "id": "mistral/mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "slug": "mistral-mistral-5-flash",
+    "vendorZh": "Mistral"
+   },
+   {
+    "id": "mistral/mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "slug": "mistral-mistral-5-nano",
+    "vendorZh": "Mistral"
+   },
+   {
+    "id": "sensenova/sensenova-6.9-flash",
+    "name": "SenseNova 6.9 Flash",
+    "slug": "sensenova-sensenova-6-9-flash",
+    "vendorZh": "SenseNova (China)"
+   }
+  ],
+  "retired": [],
+  "newVendors": [
+   {
+    "id": "sensenova",
+    "nameZh": "SenseNova (China)"
+   }
+  ],
+  "flagships": [],
+  "champions": [
+   {
+    "key": "newest",
+    "label": "最新发布",
+    "before": "Seed 2.2 Turbo",
+    "after": "Mistral 5 Flash",
+    "slug": "mistral-mistral-5-flash"
+   }
+  ],
+  "date": "2026-12-17T18:38:27.612Z",
+  "summary": "**新模型（3）**\n- Mistral 5 Flash · Mistral\n- Mistral 5 Nano · Mistral\n- SenseNova 6.9 Flash · SenseNova (China)\n**新厂商（1）**\n- SenseNova (China)\n**冠军易主（1）**\n- 最新发布：Seed 2.2 Turbo → Mistral 5 Flash"
+ },
+ {
+  "newModels": [
+   {
     "id": "juice/juice-1",
     "name": "Juice 1",
     "slug": "juice-juice-1",

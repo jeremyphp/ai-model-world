@@ -39,7 +39,7 @@
     {
       "id": "ale_bench",
       "inEci": false,
-      "models": 172,
+      "models": 173,
       "randomBaseline": null,
       "releaseDate": "2025-06-10",
       "scoreCeiling": null,
@@ -63,7 +63,7 @@
     {
       "id": "apex_agents",
       "inEci": true,
-      "models": 82,
+      "models": 84,
       "randomBaseline": 0,
       "releaseDate": "2026-01-21",
       "scoreCeiling": 100,
@@ -75,7 +75,7 @@
     {
       "id": "arc_agi",
       "inEci": true,
-      "models": 130,
+      "models": 131,
       "randomBaseline": 0,
       "releaseDate": "2019-11-05",
       "scoreCeiling": 100,
@@ -87,7 +87,7 @@
     {
       "id": "arc_agi_2",
       "inEci": true,
-      "models": 131,
+      "models": 132,
       "randomBaseline": 0,
       "releaseDate": "2025-03-24",
       "scoreCeiling": 100,
@@ -327,7 +327,7 @@
     {
       "id": "critpt_v2",
       "inEci": true,
-      "models": 76,
+      "models": 77,
       "randomBaseline": 0,
       "releaseDate": "2026-10-22",
       "scoreCeiling": 100,
@@ -375,7 +375,7 @@
     {
       "id": "deepswe",
       "inEci": false,
-      "models": 48,
+      "models": 90,
       "randomBaseline": 0,
       "releaseDate": "2026-05-26",
       "scoreCeiling": 100,
@@ -891,7 +891,7 @@
     {
       "id": "posttrainbench",
       "inEci": true,
-      "models": 25,
+      "models": 26,
       "randomBaseline": 0,
       "releaseDate": "2026-03-11",
       "scoreCeiling": 100,
@@ -915,7 +915,7 @@
     {
       "id": "proofbench",
       "inEci": true,
-      "models": 101,
+      "models": 102,
       "randomBaseline": 0,
       "releaseDate": "2026-01-30",
       "scoreCeiling": 100,
@@ -927,7 +927,7 @@
     {
       "id": "rli",
       "inEci": true,
-      "models": 28,
+      "models": 30,
       "randomBaseline": 0,
       "releaseDate": "2025-10-29",
       "scoreCeiling": 100,
@@ -951,7 +951,7 @@
     {
       "id": "simplebench",
       "inEci": true,
-      "models": 131,
+      "models": 132,
       "randomBaseline": 16.67,
       "releaseDate": "2024-10-31",
       "scoreCeiling": 100,
@@ -987,7 +987,7 @@
     {
       "id": "spireclimb",
       "inEci": true,
-      "models": 17,
+      "models": 18,
       "randomBaseline": 0,
       "releaseDate": "2026-10-14",
       "scoreCeiling": 100,
@@ -1011,7 +1011,7 @@
     {
       "id": "spireclimb_sts2_a10",
       "inEci": false,
-      "models": 17,
+      "models": 18,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1095,7 +1095,7 @@
     {
       "id": "swe_bench_pro",
       "inEci": false,
-      "models": 58,
+      "models": 83,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1143,7 +1143,7 @@
     {
       "id": "terminal_bench",
       "inEci": false,
-      "models": 65,
+      "models": 105,
       "randomBaseline": null,
       "releaseDate": null,
       "scoreCeiling": null,
@@ -1285,7 +1285,7 @@
       "unit": "pct"
     }
   ],
-  "generatedAt": "2026-12-17T07:45:57.226Z",
+  "generatedAt": "2026-12-17T18:38:27.612Z",
   "models": [
     {
       "benchmarks": {
@@ -9264,6 +9264,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "ale_bench",
           "score": 621.92,
@@ -9367,6 +9375,14 @@
           "score": 0.86,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -10954,7 +10970,7 @@
         "eci": 146.85,
         "fiction_live": null,
         "gpqa_diamond": 85.86,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 53.5,
         "swe_bench_vendor": 77.2,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -10972,6 +10988,30 @@
           "score": 77.2,
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/Qwen/Qwen3.6-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 53.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 63.4,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 13.3,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
           "unit": "pct"
         },
         {
@@ -11023,6 +11063,7 @@
         "benchmarks.aime": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.swe_bench_vendor": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -11060,6 +11101,14 @@
           "score": 0.86,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 13.3,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
           "unit": "pct"
         },
         {
@@ -11128,10 +11177,26 @@
         },
         {
           "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 53.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
           "league": "swe_bench_vendor",
           "score": 77.2,
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/Qwen/Qwen3.6-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 63.4,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
           "unit": "pct"
         }
       ],
@@ -11635,9 +11700,9 @@
         "totalB": null
       },
       "pricing": {
-        "cachedInputPerMTok": 0.52,
-        "inputPerMTok": 1.04,
-        "outputPerMTok": 6.24
+        "cachedInputPerMTok": 0.1268,
+        "inputPerMTok": 1.31,
+        "outputPerMTok": 7.88
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -11655,7 +11720,7 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.sizeTier": "derived",
-        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.cachedInputPerMTok": "litellm",
         "pricing.inputPerMTok": "models.dev",
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
@@ -12225,9 +12290,9 @@
         {
           "attribution": "vendor-self-reported",
           "league": "terminal_bench",
-          "score": 69.7,
+          "score": 74.5,
           "source": "models.dev",
-          "sourceUrl": "https://qwen.ai/blog?id=qwen3.7",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
           "unit": "pct"
         },
         {
@@ -12236,6 +12301,14 @@
           "score": 78.3,
           "source": "models.dev",
           "sourceUrl": "https://qwen.ai/blog?id=qwen3.7",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 21.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
           "unit": "pct"
         },
         {
@@ -12375,6 +12448,14 @@
           "score": 13.43,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 21.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
           "unit": "pct"
         },
         {
@@ -12540,9 +12621,9 @@
         {
           "attribution": "vendor-self-reported",
           "league": "terminal_bench",
-          "score": 69.7,
+          "score": 74.5,
           "source": "models.dev",
-          "sourceUrl": "https://qwen.ai/blog?id=qwen3.7",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
           "unit": "pct"
         },
         {
@@ -12565,7 +12646,7 @@
         "eci": 148.01,
         "fiction_live": null,
         "gpqa_diamond": 87.88,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 57.6,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -12577,6 +12658,30 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 57.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 64,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 16.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "frontier_code",
@@ -12620,6 +12725,7 @@
         "benchmarks.aime": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -12664,6 +12770,14 @@
           "score": 9.14,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 16.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
           "unit": "pct"
         },
         {
@@ -12728,6 +12842,22 @@
           "score": 2.8,
           "source": "epoch.ai",
           "sourceUrl": "https://osworld-v2.xlang.ai/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 57.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 64,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen3.8-27B",
           "unit": "pct"
         }
       ],
@@ -12915,7 +13045,7 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.05,
-        "inputPerMTok": 0.33,
+        "inputPerMTok": 0.32,
         "outputPerMTok": 2.4
       },
       "provenance": {
@@ -13826,6 +13956,14 @@
       "coding": [
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 26.97,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "deepswe",
           "score": 57.46,
           "source": "epoch.ai",
@@ -14073,6 +14211,14 @@
           "score": 47.3,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 26.97,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -14594,7 +14740,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 21.2,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 61.8,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-04T13:37:48.491Z",
       "id": "alibaba/qwen4-35b-a3b",
@@ -14630,6 +14793,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
@@ -14672,6 +14836,14 @@
           "score": 33.43,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 61.8,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
           "unit": "pct"
         },
         {
@@ -14729,6 +14901,14 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 21.2,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "unit": "pct"
         }
       ],
       "slug": "alibaba-qwen4-35b-a3b",
@@ -14754,6 +14934,22 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 45.15,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 75.7,
+          "source": "models.dev",
+          "sourceUrl": "https://qwen.ai/blog?id=qwen4-max",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "ale_bench",
@@ -14869,6 +15065,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 75.7,
+          "source": "models.dev",
+          "sourceUrl": "https://qwen.ai/blog?id=qwen4-max",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "ebr_bench",
           "score": 40,
@@ -14970,6 +15174,14 @@
           "score": 0,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 45.15,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         }
       ],
@@ -15281,7 +15493,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 33.94,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-02T11:59:13.949Z",
       "id": "amazon/ergo-1.0",
@@ -15312,6 +15533,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
         "maxOutput": "models.dev",
@@ -15324,12 +15546,30 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-01",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "third-party",
+          "league": "apex_agents",
+          "score": 57.2,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 33.94,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        }
+      ],
       "slug": "amazon-ergo-1-0",
       "trainingComputeFlop": null,
       "vendorId": "amazon"
@@ -17440,11 +17680,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88,
+          "score": 44.85,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -17878,11 +18118,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88,
+          "score": 44.85,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -17929,7 +18169,7 @@
         "eci": 166.05,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 99.1,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1758.05
@@ -17942,11 +18182,27 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 55.8,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 99.1,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 57.58,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 67.4,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-5-1-mythos-5-1-system-card",
           "unit": "pct"
         },
         {
@@ -18040,6 +18296,7 @@
         "benchmarks.aime": "epoch.ai",
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -18150,6 +18407,14 @@
           "score": 77.71,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 67.4,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-5-1-mythos-5-1-system-card",
           "unit": "pct"
         },
         {
@@ -18361,11 +18626,19 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 55.8,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 99.1,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 57.58,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -18412,7 +18685,7 @@
         "eci": 172.06,
         "fiction_live": null,
         "gpqa_diamond": 93.88,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 93,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -18424,6 +18697,30 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 93,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 65.76,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "cursorbench",
@@ -18500,6 +18797,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -18601,6 +18899,14 @@
           "score": 61.3,
           "source": "epoch.ai",
           "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
           "unit": "pct"
         },
         {
@@ -18785,6 +19091,22 @@
           "score": 17.33,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 93,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 65.76,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -19535,7 +19857,7 @@
         "eci": 160.1,
         "fiction_live": null,
         "gpqa_diamond": 89.65,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 87.23,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -19548,11 +19870,27 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 39.2,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 87.23,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 40,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 59.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -19639,6 +19977,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -19740,6 +20079,14 @@
           "score": 48.4,
           "source": "epoch.ai",
           "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 59.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -19895,11 +20242,19 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 39.2,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 87.23,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-haiku-5-5",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 40,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -20572,7 +20927,7 @@
         "eci": 144.64,
         "fiction_live": null,
         "gpqa_diamond": 77.27,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 17.75,
         "swe_bench_vendor": null,
         "swe_bench_verified": 73.35,
         "webdev_arena_elo": 1388.97
@@ -20590,6 +20945,14 @@
           "score": 73.35,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 17.75,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "unit": "pct"
         },
         {
@@ -20659,6 +21022,7 @@
         "benchmarks.aime": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.swe_bench_verified": "epoch.ai",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
@@ -20850,6 +21214,14 @@
           "score": 60,
           "source": "epoch.ai",
           "sourceUrl": "https://simple-bench.com/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 17.75,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "unit": "pct"
         },
         {
@@ -21561,7 +21933,7 @@
         "eci": 151.68,
         "fiction_live": null,
         "gpqa_diamond": 86.05,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 23.44,
         "swe_bench_vendor": null,
         "swe_bench_verified": 76.65,
         "webdev_arena_elo": 1494.89
@@ -21579,6 +21951,14 @@
           "score": 76.65,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 23.44,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "unit": "pct"
         },
         {
@@ -21657,6 +22037,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.swe_bench_verified": "epoch.ai",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
@@ -21952,6 +22333,14 @@
           "score": 45.7,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 23.44,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "unit": "pct"
         },
         {
@@ -22569,6 +22958,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 31.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 78.18,
@@ -22820,6 +23217,14 @@
           "score": 55.3,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 31.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -23143,6 +23548,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 49.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 82.09,
@@ -23346,6 +23759,14 @@
           "score": 12,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 49.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -23645,11 +24066,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 74.6,
+          "score": 23.64,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-8",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -24099,11 +24520,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 74.6,
+          "score": 23.64,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-8",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -24213,7 +24634,7 @@
         "eci": 164.11,
         "fiction_live": null,
         "gpqa_diamond": 93.88,
-        "swe_bench_pro": 79.2,
+        "swe_bench_pro": 99.4,
         "swe_bench_vendor": 96,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1686.99
@@ -24234,11 +24655,19 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "swe_bench_pro",
-          "score": 79.2,
+          "score": 99.4,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-opus-5-system-card",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 53.94,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -24664,11 +25093,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "swe_bench_pro",
-          "score": 79.2,
+          "score": 99.4,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-opus-5-system-card",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
           "unit": "pct"
         },
         {
@@ -24677,6 +25106,14 @@
           "score": 96,
           "source": "models.dev",
           "sourceUrl": "https://www.anthropic.com/claude-opus-5-system-card",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 53.94,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -24723,7 +25160,7 @@
         "eci": 167.79,
         "fiction_live": null,
         "gpqa_diamond": 90.59,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 89.9,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1820.31
@@ -24737,10 +25174,26 @@
       "coding": [
         {
           "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 66.4,
+          "league": "swe_bench_pro",
+          "score": 89.9,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-opus-5-5",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-5-system-card",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 65.76,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.2,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-5-system-card",
           "unit": "pct"
         },
         {
@@ -24835,6 +25288,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -24945,6 +25399,14 @@
           "score": 58.1,
           "source": "epoch.ai",
           "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.2,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-5-system-card",
           "unit": "pct"
         },
         {
@@ -25149,10 +25611,18 @@
         },
         {
           "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 66.4,
+          "league": "swe_bench_pro",
+          "score": 89.9,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-opus-5-5",
+          "sourceUrl": "https://www.anthropic.com/claude-opus-5-5-system-card",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 65.76,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -27444,7 +27914,7 @@
         "eci": 156.74,
         "fiction_live": null,
         "gpqa_diamond": 90.53,
-        "swe_bench_pro": 63.2,
+        "swe_bench_pro": 93.15,
         "swe_bench_vendor": 85.2,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1536.72
@@ -27465,19 +27935,19 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "swe_bench_pro",
-          "score": 63.2,
+          "score": 93.15,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 80.4,
+          "score": 14.59,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -27838,11 +28308,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "swe_bench_pro",
-          "score": 63.2,
+          "score": 93.15,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
           "unit": "pct"
         },
         {
@@ -27854,11 +28324,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 80.4,
+          "score": 14.59,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-sonnet-5",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -27897,7 +28367,7 @@
         "eci": 165.74,
         "fiction_live": null,
         "gpqa_diamond": 95.58,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 95.79,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1786.26
@@ -27910,11 +28380,27 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 70.6,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 95.79,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 63.94,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 71,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5-system-card",
           "unit": "pct"
         },
         {
@@ -28009,6 +28495,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -28111,6 +28598,14 @@
           "score": 54.4,
           "source": "epoch.ai",
           "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 71,
+          "source": "models.dev",
+          "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5-system-card",
           "unit": "pct"
         },
         {
@@ -28290,11 +28785,19 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 70.6,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 95.79,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/claude-sonnet-5-5",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 63.94,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -36836,7 +37339,7 @@
         "eci": 146.25,
         "fiction_live": 53.1,
         "gpqa_diamond": 71.21,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 15.56,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1324.67
@@ -36848,6 +37351,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 15.56,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
@@ -36862,6 +37373,14 @@
           "score": 74.2,
           "source": "epoch.ai",
           "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0.6,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -36912,8 +37431,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.13,
-        "inputPerMTok": 0.28,
-        "outputPerMTok": 0.42
+        "inputPerMTok": 0.273,
+        "outputPerMTok": 0.41
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -36921,6 +37440,7 @@
         "benchmarks.eci": "epoch.ai",
         "benchmarks.fiction_live": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -37025,6 +37545,14 @@
           "score": 2.86,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0.6,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -37137,6 +37665,14 @@
           "score": 40,
           "source": "epoch.ai",
           "sourceUrl": "https://simple-bench.com/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 15.56,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "unit": "pct"
         },
         {
@@ -37958,6 +38494,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 53.3,
+          "source": "models.dev",
+          "sourceUrl": "https://deepswe.datacurve.ai/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 69.23,
@@ -38111,6 +38655,14 @@
           "score": 7.14,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 53.3,
+          "source": "models.dev",
+          "sourceUrl": "https://deepswe.datacurve.ai/",
           "unit": "pct"
         },
         {
@@ -39090,6 +39642,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 62.8,
+          "source": "models.dev",
+          "sourceUrl": "https://deepswe.datacurve.ai/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 69.99,
@@ -39276,6 +39836,14 @@
           "score": 51.14,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 62.8,
+          "source": "models.dev",
+          "sourceUrl": "https://deepswe.datacurve.ai/",
           "unit": "pct"
         },
         {
@@ -39818,11 +40386,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 87.9,
+          "score": 6.67,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -39914,7 +40482,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.044,
         "inputPerMTok": 1.32,
-        "outputPerMTok": 3.96
+        "outputPerMTok": 3.8
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -40156,11 +40724,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 87.9,
+          "score": 6.67,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -40583,11 +41151,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 42.3,
+          "score": 38.48,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -40664,7 +41232,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.006,
         "inputPerMTok": 0.28,
-        "outputPerMTok": 1.1
+        "outputPerMTok": 1.08
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
@@ -40906,11 +41474,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 42.3,
+          "score": 38.48,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -41716,7 +42284,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 21.82,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 75.2,
+          "source": "models.dev",
+          "sourceUrl": "https://fireworks.ai/blog/ember-1",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-09-24T13:45:17.240Z",
       "id": "fireworks/ember-1",
@@ -41750,6 +42335,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -41761,12 +42347,30 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-09-22",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 75.2,
+          "source": "models.dev",
+          "sourceUrl": "https://fireworks.ai/blog/ember-1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 21.82,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        }
+      ],
       "slug": "fireworks-ember-1",
       "trainingComputeFlop": null,
       "vendorId": "fireworks"
@@ -46203,6 +46807,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 73.93,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=2.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "livebench_coding",
           "score": 74.6,
           "source": "livebench",
@@ -46535,6 +47147,14 @@
           "score": 72.93,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 73.93,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=2.1",
           "unit": "pct"
         },
         {
@@ -47523,11 +48143,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 70.3,
+          "score": 2.73,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-8",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -48042,11 +48662,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 70.3,
+          "score": 2.73,
           "source": "models.dev",
-          "sourceUrl": "https://www.anthropic.com/news/claude-opus-4-8",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -49506,11 +50126,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 85.8,
+          "score": 12.42,
           "source": "models.dev",
-          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-3-7-flash/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -49832,11 +50452,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 85.8,
+          "score": 12.42,
           "source": "models.dev",
-          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-3-7-flash/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -49872,11 +50492,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 89.4,
+          "score": 18.18,
           "source": "models.dev",
-          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -50253,11 +50873,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 89.4,
+          "score": 18.18,
           "source": "models.dev",
-          "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -50304,7 +50924,7 @@
         "eci": 166.1,
         "fiction_live": null,
         "gpqa_diamond": 96.4,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 99.22,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1679.5
@@ -50316,6 +50936,30 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 99.22,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 55.45,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 77.9,
+          "source": "models.dev",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-argon/",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "cursorbench",
@@ -50394,6 +51038,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -50496,6 +51141,14 @@
           "score": 56.5,
           "source": "epoch.ai",
           "sourceUrl": "https://cursor.com/cursorbench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 77.9,
+          "source": "models.dev",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-argon/",
           "unit": "pct"
         },
         {
@@ -50684,6 +51337,22 @@
         },
         {
           "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 99.22,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 55.45,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "vending_bench_2",
           "score": 13718.16,
           "source": "epoch.ai",
@@ -50730,6 +51399,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 64.55,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "cursorbench",
@@ -51041,6 +51718,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 64.55,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "vending_bench_2",
           "score": 16484.21,
           "source": "epoch.ai",
@@ -51318,6 +52003,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "rli",
+          "score": 15,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simplebench",
           "score": 91.7,
           "source": "epoch.ai",
@@ -51396,6 +52089,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 65.2,
+          "source": "models.dev",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "cursorbench",
@@ -51659,6 +52360,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "rli",
+          "score": 23.33,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simplebench",
           "score": 94.4,
           "source": "epoch.ai",
@@ -51695,6 +52404,14 @@
           "score": 50.67,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 65.2,
+          "source": "models.dev",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/",
           "unit": "pct"
         },
         {
@@ -56194,7 +56911,7 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 58.28,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -56205,7 +56922,32 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 58.28,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 27,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 42.48,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 262144,
       "firstSeenAt": "2026-12-01T04:13:16.503Z",
       "id": "inclusionai/ling-3.2-air",
@@ -56235,9 +56977,11 @@
         "outputPerMTok": 1
       },
       "provenance": {
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
@@ -56250,12 +56994,38 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-11-24",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 42.48,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 58.28,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 27,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-air",
+          "unit": "pct"
+        }
+      ],
       "slug": "inclusionai-ling-3-2-air",
       "trainingComputeFlop": null,
       "vendorId": "inclusionai"
@@ -56278,7 +57048,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 40.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 72.1,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1000000,
       "firstSeenAt": "2026-11-15T08:26:58.224Z",
       "id": "inclusionai/ling-3.2-flash",
@@ -56311,6 +57098,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
@@ -56323,12 +57111,30 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-11-05",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 72.1,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 40.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+          "unit": "pct"
+        }
+      ],
       "slug": "inclusionai-ling-3-2-flash",
       "trainingComputeFlop": null,
       "vendorId": "inclusionai"
@@ -57800,7 +58606,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 88.4,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 64.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1000000,
       "firstSeenAt": "2026-11-02T22:28:32.207Z",
       "id": "meituan/longcat-2.5",
@@ -57832,6 +58655,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
@@ -57844,12 +58668,30 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-11-02",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 64.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 88.4,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+          "unit": "pct"
+        }
+      ],
       "slug": "meituan-longcat-2-5",
       "trainingComputeFlop": null,
       "vendorId": "meituan"
@@ -60461,11 +61303,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 40.9,
+          "score": 30.61,
           "source": "models.dev",
-          "sourceUrl": "https://research.meta.ai/blog/muse-ember",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -60679,11 +61521,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 40.9,
+          "score": 30.61,
           "source": "models.dev",
-          "sourceUrl": "https://research.meta.ai/blog/muse-ember",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         }
       ],
@@ -60709,7 +61551,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 54,
+          "source": "models.dev",
+          "sourceUrl": "https://dev.meta.ai/models/muse-ember",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-12-09T00:19:06.272Z",
       "id": "meta/muse-ember-1.1",
@@ -60749,6 +61600,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -60779,6 +61631,14 @@
           "attribution": "third-party",
           "league": "chess_puzzles",
           "score": 47,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "critpt_v2",
+          "score": 68,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -60837,6 +61697,14 @@
           "score": 29.6,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 54,
+          "source": "models.dev",
+          "sourceUrl": "https://dev.meta.ai/models/muse-ember",
           "unit": "pct"
         }
       ],
@@ -60994,7 +61862,7 @@
         "eci": 154.75,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": 61.5,
+        "swe_bench_pro": 51.5,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1541.55
@@ -61007,11 +61875,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "swe_bench_pro",
-          "score": 61.5,
+          "score": 51.5,
           "source": "models.dev",
-          "sourceUrl": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "unit": "pct"
         },
         {
@@ -61226,11 +62094,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "swe_bench_pro",
-          "score": 61.5,
+          "score": 51.5,
           "source": "models.dev",
-          "sourceUrl": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
           "unit": "pct"
         },
         {
@@ -61628,11 +62496,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88.8,
+          "score": 14.85,
           "source": "models.dev",
-          "sourceUrl": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -61951,11 +62819,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88.8,
+          "score": 14.85,
           "source": "models.dev",
-          "sourceUrl": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -62058,7 +62926,7 @@
         "eci": 155.56,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 95.02,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -62070,6 +62938,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 95.02,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
         {
           "attribution": "vendor-self-reported",
           "league": "terminal_bench",
@@ -62127,6 +63003,7 @@
       "provenance": {
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -62220,6 +63097,14 @@
           "score": 58,
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/meta-models/Muse-Spark-Open-816B-A42B",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 95.02,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
           "unit": "pct"
         },
         {
@@ -62406,7 +63291,7 @@
         "eci": 161.26,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 96.73,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -62419,11 +63304,19 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 52,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.73,
           "source": "models.dev",
-          "sourceUrl": "https://research.meta.ai/static/muse-wonder-model-card",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 46.97,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -62486,6 +63379,7 @@
       "provenance": {
         "benchmarks.aime": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -62669,6 +63563,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.73,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
           "attribution": "vendor-self-reported",
           "league": "swe_marathon",
           "score": 53.1,
@@ -62677,11 +63579,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 52,
+          "score": 46.97,
           "source": "models.dev",
-          "sourceUrl": "https://research.meta.ai/static/muse-wonder-model-card",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -63038,7 +63940,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 84.6,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 73.2,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1050000,
       "firstSeenAt": "2026-11-19T09:30:04.067Z",
       "id": "microsoft/mai-code-2",
@@ -63072,6 +63991,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -63083,12 +64003,30 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-11-17",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 73.2,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 84.6,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        }
+      ],
       "slug": "microsoft-mai-code-2",
       "trainingComputeFlop": null,
       "vendorId": "microsoft"
@@ -63111,7 +64049,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 78.3,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 59.9,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1050000,
       "firstSeenAt": "2026-11-19T09:30:04.067Z",
       "id": "microsoft/mai-code-2-flash",
@@ -63145,6 +64100,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -63156,12 +64112,30 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-11-17",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 59.9,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 78.3,
+          "source": "models.dev",
+          "sourceUrl": "https://microsoft.ai/pdf/MAI-Code-2-And-MAI-Code-2-Flash-Model-Card.pdf",
+          "unit": "pct"
+        }
+      ],
       "slug": "microsoft-mai-code-2-flash",
       "trainingComputeFlop": null,
       "vendorId": "microsoft"
@@ -65287,6 +66261,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 54.9,
@@ -65385,6 +66367,14 @@
           "score": 0.57,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -65606,11 +66596,19 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 66,
+          "score": 7.58,
           "source": "models.dev",
-          "sourceUrl": "https://www.minimax.io/blog/minimax-m3",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 9.1,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -65768,6 +66766,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 9.1,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "dtbench",
           "score": 78.93,
@@ -65888,11 +66894,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 66,
+          "score": 7.58,
           "source": "models.dev",
-          "sourceUrl": "https://www.minimax.io/blog/minimax-m3",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -65923,7 +66929,7 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 96.57,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -65934,7 +66940,32 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.57,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 38.1,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 73.7,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1000000,
       "firstSeenAt": "2026-10-19T19:28:45.778Z",
       "id": "minimax/minimax-m3.1-flash",
@@ -65964,9 +66995,11 @@
         "outputPerMTok": 0.6
       },
       "provenance": {
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -65978,12 +67011,38 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-10-19",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 73.7,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.57,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 38.1,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+          "unit": "pct"
+        }
+      ],
       "slug": "minimax-minimax-m3-1-flash",
       "trainingComputeFlop": null,
       "vendorId": "minimax"
@@ -66080,7 +67139,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 56.6,
+          "source": "models.dev",
+          "sourceUrl": "https://www.minimax.io/blog/m4",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1000000,
       "firstSeenAt": "2026-12-03T16:05:22.557Z",
       "id": "minimax/minimax-m4",
@@ -66115,6 +67183,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -66126,12 +67195,22 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-03",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 56.6,
+          "source": "models.dev",
+          "sourceUrl": "https://www.minimax.io/blog/m4",
+          "unit": "pct"
+        }
+      ],
       "slug": "minimax-minimax-m4",
       "trainingComputeFlop": null,
       "vendorId": "minimax"
@@ -66388,7 +67467,7 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 1.51,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -66400,6 +67479,14 @@
         "toolCall": false
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 1.51,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "aider_polyglot",
@@ -66444,6 +67531,7 @@
         "outputPerMTok": null
       },
       "provenance": {
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "coding": "derived",
@@ -66478,6 +67566,14 @@
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "index"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 1.51,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
+          "unit": "pct"
         }
       ],
       "slug": "mistral-codestral-22b-v0-1",
@@ -68441,6 +69537,148 @@
     },
     {
       "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-17T18:38:27.612Z",
+      "id": "mistral/mistral-5-flash",
+      "knowledgeCutoff": null,
+      "license": "LicenseRef-Mistral",
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Flash",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.025,
+        "inputPerMTok": 0.21,
+        "outputPerMTok": 0.6
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-17",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "mistral-mistral-5-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "mistral"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-17T18:38:27.612Z",
+      "id": "mistral/mistral-5-nano",
+      "knowledgeCutoff": null,
+      "license": "LicenseRef-Mistral",
+      "maxOutput": 262144,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "Mistral 5 Nano",
+      "openWeights": true,
+      "params": {
+        "activeB": null,
+        "confidence": "unknown",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.0125,
+        "inputPerMTok": 0.105,
+        "outputPerMTok": 0.3
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "license": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-17",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "mistral-mistral-5-nano",
+      "trainingComputeFlop": null,
+      "vendorId": "mistral"
+    },
+    {
+      "benchmarks": {
         "aime": 0.28,
         "arc_agi_2": null,
         "eci": 103.29,
@@ -69614,6 +70852,22 @@
       "coding": [
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 27.88,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 61.7,
+          "source": "models.dev",
+          "sourceUrl": "https://mistral.ai/news/mistral-large-4/",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "livebench_coding",
           "score": 77.16,
           "source": "livebench",
@@ -69730,6 +70984,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 61.7,
+          "source": "models.dev",
+          "sourceUrl": "https://mistral.ai/news/mistral-large-4/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "dtbench",
           "score": 88.24,
@@ -69783,6 +71045,14 @@
           "score": 10,
           "source": "epoch.ai",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 27.88,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -74072,7 +75342,7 @@
         "eci": 145.52,
         "fiction_live": 40.6,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 27.67,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -74084,6 +75354,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 27.67,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "terminal_bench_2_0",
@@ -74162,6 +75440,7 @@
       "provenance": {
         "benchmarks.eci": "epoch.ai",
         "benchmarks.fiction_live": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
@@ -74283,6 +75562,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 27.67,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "terminal_bench_2_0",
           "score": 27.8,
           "source": "epoch.ai",
@@ -74343,6 +75630,14 @@
           "score": 59.1,
           "source": "epoch.ai",
           "sourceUrl": "https://aider.chat/docs/leaderboards/#polyglot-leaderboard",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -74439,6 +75734,14 @@
           "score": 17.6,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -75824,7 +77127,7 @@
         "eci": 158.38,
         "fiction_live": null,
         "gpqa_diamond": 93.12,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 97.7,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1674.26
@@ -75837,11 +77140,19 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 88.3,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 97.7,
           "source": "models.dev",
-          "sourceUrl": "https://www.kimi.com/blog/kimi-k3",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 23.03,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -75950,6 +77261,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -76216,6 +77528,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 97.7,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
           "attribution": "vendor-self-reported",
           "league": "swe_marathon",
           "score": 42,
@@ -76224,11 +77544,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88.3,
+          "score": 23.03,
           "source": "models.dev",
-          "sourceUrl": "https://www.kimi.com/blog/kimi-k3",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -76360,6 +77680,22 @@
       "coding": [
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 59.7,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 75.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "ale_bench",
           "score": 1932.75,
           "source": "epoch.ai",
@@ -76454,6 +77790,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 75.5,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "dtbench",
           "score": 93.33,
@@ -76491,6 +77835,14 @@
           "score": 91,
           "source": "epoch.ai",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 59.7,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -77440,7 +78792,7 @@
         "toolCall": false
       },
       "coding": [],
-      "contextWindow": 128000,
+      "contextWindow": 8192,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
       "knowledgeCutoff": null,
@@ -78650,7 +80002,7 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
-        "promptCaching": null,
+        "promptCaching": true,
         "reasoning": true,
         "structuredOutput": null,
         "toolCall": false
@@ -78679,11 +80031,12 @@
         "totalB": 4.3
       },
       "pricing": {
-        "cachedInputPerMTok": null,
-        "inputPerMTok": null,
-        "outputPerMTok": null
+        "cachedInputPerMTok": 0.025,
+        "inputPerMTok": 0.05,
+        "outputPerMTok": 0.15
       },
       "provenance": {
+        "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
         "contextWindow": "models.dev",
@@ -78692,6 +80045,9 @@
         "name": "models.dev",
         "openWeights": "models.dev",
         "params.totalB": "huggingface",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
         "vendorId": "derived"
@@ -78734,7 +80090,7 @@
         {
           "attribution": "vendor-self-reported",
           "league": "terminal_bench",
-          "score": 24.58,
+          "score": 29.7,
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
           "unit": "pct"
@@ -78818,7 +80174,7 @@
         {
           "attribution": "vendor-self-reported",
           "league": "terminal_bench",
-          "score": 24.58,
+          "score": 29.7,
           "source": "models.dev",
           "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
           "unit": "pct"
@@ -78977,7 +80333,7 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 51.78,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -78988,7 +80344,32 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 51.78,
+          "source": "models.dev",
+          "sourceUrl": "https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 0.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 24.65,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-10-15T01:52:08.944Z",
       "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
@@ -79018,8 +80399,10 @@
         "outputPerMTok": null
       },
       "provenance": {
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -79029,12 +80412,38 @@
         "params.totalB": "huggingface",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-10-15",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 24.65,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 51.78,
+          "source": "models.dev",
+          "sourceUrl": "https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Super-and-Lightning-Technical-Report.pdf",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 0.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        }
+      ],
       "slug": "nvidia-nemotron-3-5-super-vl-120b-a12b",
       "trainingComputeFlop": null,
       "vendorId": "nvidia"
@@ -90196,11 +91605,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 60,
+          "score": 1.82,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -90480,11 +91889,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 60,
+          "score": 1.82,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -92014,11 +93423,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 84.7,
+          "score": 17.58,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-5-6/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -92339,11 +93748,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 84.7,
+          "score": 17.58,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-5-6/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -92482,11 +93891,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88.8,
+          "score": 38.48,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-5-6/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -92911,11 +94320,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88.8,
+          "score": 38.48,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-5-6/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -93072,11 +94481,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 87.4,
+          "score": 21.52,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-5-6/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -93397,11 +94806,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 87.4,
+          "score": 21.52,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-5-6/",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -93511,7 +94920,7 @@
         "eci": 168.71,
         "fiction_live": null,
         "gpqa_diamond": 95.77,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 96.9,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1800.28
@@ -93524,11 +94933,19 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 57.9,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.9,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-6-astra/",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 87.42,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=2.1",
           "unit": "pct"
         },
         {
@@ -93615,6 +95032,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -93945,11 +95363,19 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 57.9,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.9,
           "source": "models.dev",
-          "sourceUrl": "https://openai.com/index/gpt-6-astra/",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 87.42,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=2.1",
           "unit": "pct"
         },
         {
@@ -94302,6 +95728,14 @@
       },
       "coding": [
         {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 16.36,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
+        {
           "attribution": "vendor-self-reported",
           "league": "deepswe",
           "score": 66.6,
@@ -94619,6 +96053,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 16.36,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "webdev_arena_elo",
           "score": 1581.95,
           "source": "epoch.ai",
@@ -94803,6 +96245,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 50.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
         {
           "attribution": "vendor-self-reported",
           "league": "deepswe",
@@ -95145,6 +96595,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 50.3,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "vending_bench_2",
           "score": 14427.85,
           "source": "epoch.ai",
@@ -95250,7 +96708,7 @@
         "eci": 167.9,
         "fiction_live": null,
         "gpqa_diamond": 95.39,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 96.11,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1758.72
@@ -95262,6 +96720,30 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.11,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 60.91,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 71.9,
+          "source": "models.dev",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-sol/",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "livebench_coding",
@@ -95346,6 +96828,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -95448,6 +96931,14 @@
           "score": 82.57,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 71.9,
+          "source": "models.dev",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-1-sol/",
           "unit": "pct"
         },
         {
@@ -95632,6 +97123,22 @@
           "score": 29.33,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 96.11,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 60.91,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -95828,6 +97335,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 53.33,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "ale_bench",
@@ -96080,6 +97595,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 53.33,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "vending_bench_2",
           "score": 9107.46,
           "source": "epoch.ai",
@@ -96264,6 +97787,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 62.4,
+          "source": "models.dev",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "ale_bench",
@@ -96554,6 +98085,14 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 62.4,
+          "source": "models.dev",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "unit": "pct"
         }
       ],
       "slug": "openai-gpt-6-2-astra",
@@ -96725,6 +98264,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 61.5,
+          "source": "models.dev",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "ale_bench",
@@ -97007,6 +98554,14 @@
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 61.5,
+          "source": "models.dev",
+          "sourceUrl": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+          "unit": "pct"
         }
       ],
       "slug": "openai-gpt-6-2-sol",
@@ -97162,7 +98717,7 @@
     {
       "benchmarks": {
         "aime": 100,
-        "arc_agi_2": null,
+        "arc_agi_2": 95.83,
         "eci": 175.08,
         "fiction_live": null,
         "gpqa_diamond": 96.53,
@@ -97179,12 +98734,28 @@
       },
       "coding": [
         {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 67.3,
+          "source": "models.dev",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "cursorbench",
           "score": 67.7,
           "source": "epoch.ai",
           "sourceUrl": "https://cursor.com/cursorbench",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 3372.47,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
         }
       ],
       "contextWindow": 1050000,
@@ -97220,6 +98791,7 @@
       },
       "provenance": {
         "benchmarks.aime": "epoch.ai",
+        "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
         "capabilities.promptCaching": "derived",
@@ -97255,10 +98827,34 @@
         },
         {
           "attribution": "third-party",
+          "league": "ale_bench",
+          "score": 3372.47,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "index"
+        },
+        {
+          "attribution": "third-party",
           "league": "apex_agents",
           "score": 79.9,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi",
+          "score": 98.5,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "arc_agi_2",
+          "score": 95.83,
+          "source": "epoch.ai",
+          "sourceUrl": "https://epoch.ai/benchmarks",
           "unit": "pct"
         },
         {
@@ -97359,8 +98955,24 @@
         },
         {
           "attribution": "third-party",
+          "league": "simplebench",
+          "score": 86.6,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simpleqa_verified",
           "score": 76.4,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb",
+          "score": 66.17,
           "source": "epoch.ai",
           "sourceUrl": null,
           "unit": "pct"
@@ -97371,6 +98983,22 @@
           "score": 68.33,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "spireclimb_sts2_a10",
+          "score": 64,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 67.3,
+          "source": "models.dev",
+          "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra/",
           "unit": "pct"
         }
       ],
@@ -98140,6 +99768,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 60.21,
@@ -98281,6 +99917,14 @@
           "score": 7.71,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -101705,7 +103349,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 40.4,
+          "source": "models.dev",
+          "sourceUrl": "https://poolside.ai/blog/introducing-laguna-s-2-1",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "poolside/laguna-s-2.1",
@@ -101735,6 +103388,7 @@
       "provenance": {
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
@@ -101744,12 +103398,22 @@
         "params.totalB": "huggingface",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-07-21",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 40.4,
+          "source": "models.dev",
+          "sourceUrl": "https://poolside.ai/blog/introducing-laguna-s-2-1",
+          "unit": "pct"
+        }
+      ],
       "slug": "poolside-laguna-s-2-1",
       "trainingComputeFlop": null,
       "vendorId": "poolside"
@@ -102245,9 +103909,9 @@
         "totalB": 27.78
       },
       "pricing": {
-        "cachedInputPerMTok": 0.0375,
-        "inputPerMTok": 0.15,
-        "outputPerMTok": 1.875
+        "cachedInputPerMTok": 0.05,
+        "inputPerMTok": 0.2,
+        "outputPerMTok": 2.5
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -102516,11 +104180,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 80.1,
+          "score": 6.36,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -102579,8 +104243,8 @@
       },
       "pricing": {
         "cachedInputPerMTok": 0.04,
-        "inputPerMTok": 0.26,
-        "outputPerMTok": 1
+        "inputPerMTok": 0.125,
+        "outputPerMTok": 0.4
       },
       "provenance": {
         "benchmarks.swe_bench_pro": "models.dev",
@@ -102659,11 +104323,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 80.1,
+          "score": 6.36,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         }
       ],
@@ -104416,6 +106080,79 @@
         "webdev_arena_elo": null
       },
       "capabilities": {
+        "promptCaching": true,
+        "reasoning": true,
+        "structuredOutput": null,
+        "toolCall": true
+      },
+      "coding": [],
+      "contextWindow": 1048576,
+      "firstSeenAt": "2026-12-17T18:38:27.612Z",
+      "id": "sensenova/sensenova-6.9-flash",
+      "knowledgeCutoff": null,
+      "license": null,
+      "maxOutput": 393216,
+      "modalities": {
+        "input": [
+          "image",
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "name": "SenseNova 6.9 Flash",
+      "openWeights": false,
+      "params": {
+        "activeB": null,
+        "confidence": "estimated",
+        "sizeTier": 1,
+        "sizeTierBasis": "price+naming",
+        "totalB": null
+      },
+      "pricing": {
+        "cachedInputPerMTok": 0.015,
+        "inputPerMTok": 0.15,
+        "outputPerMTok": 0.6
+      },
+      "provenance": {
+        "capabilities.promptCaching": "derived",
+        "capabilities.reasoning": "models.dev",
+        "capabilities.toolCall": "models.dev",
+        "contextWindow": "models.dev",
+        "maxOutput": "models.dev",
+        "modalities": "models.dev",
+        "name": "models.dev",
+        "openWeights": "models.dev",
+        "params.sizeTier": "derived",
+        "pricing.cachedInputPerMTok": "models.dev",
+        "pricing.inputPerMTok": "models.dev",
+        "pricing.outputPerMTok": "models.dev",
+        "releaseDate": "models.dev",
+        "releaseDatePrecision": "models.dev",
+        "vendorId": "derived"
+      },
+      "releaseDate": "2026-12-14",
+      "releaseDatePrecision": "day",
+      "retiredAt": null,
+      "scores": [],
+      "slug": "sensenova-sensenova-6-9-flash",
+      "trainingComputeFlop": null,
+      "vendorId": "sensenova"
+    },
+    {
+      "benchmarks": {
+        "aime": null,
+        "arc_agi_2": null,
+        "eci": null,
+        "fiction_live": null,
+        "gpqa_diamond": null,
+        "swe_bench_pro": null,
+        "swe_bench_vendor": null,
+        "swe_bench_verified": null,
+        "webdev_arena_elo": null
+      },
+      "capabilities": {
         "promptCaching": null,
         "reasoning": null,
         "structuredOutput": null,
@@ -105063,6 +106800,22 @@
       },
       "coding": [
         {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 63.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.8,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "webdev_arena_elo",
           "score": 1570.15,
@@ -105142,11 +106895,27 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.8,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "proofbench",
           "score": 42,
           "source": "epoch.ai",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 63.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5",
           "unit": "pct"
         },
         {
@@ -105181,6 +106950,22 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 85,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5-preview",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 67.7,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5-preview",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "webdev_arena_elo",
@@ -105259,11 +107044,27 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 67.7,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5-preview",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "proofbench",
           "score": 42,
           "source": "epoch.ai",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "terminal_bench",
+          "score": 85,
+          "source": "models.dev",
+          "sourceUrl": "https://www.stepfun.com/step-5-preview",
           "unit": "pct"
         },
         {
@@ -105370,7 +107171,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 66.4,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/introducing-subq-savant",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 4194304,
       "firstSeenAt": "2026-12-04T13:37:48.491Z",
       "id": "subquadratic/subq-savant-1.4",
@@ -105405,6 +107215,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -105416,12 +107227,22 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-12-02",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 66.4,
+          "source": "models.dev",
+          "sourceUrl": "https://subq.ai/introducing-subq-savant",
+          "unit": "pct"
+        }
+      ],
       "slug": "subquadratic-subq-savant-1-4",
       "trainingComputeFlop": null,
       "vendorId": "subquadratic"
@@ -105472,7 +107293,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.027,
         "inputPerMTok": 0.107,
-        "outputPerMTok": 0.635
+        "outputPerMTok": 0.637
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -105545,7 +107366,7 @@
       "pricing": {
         "cachedInputPerMTok": 0.038,
         "inputPerMTok": 0.153,
-        "outputPerMTok": 1.589
+        "outputPerMTok": 1.592
       },
       "provenance": {
         "capabilities.promptCaching": "derived",
@@ -106840,7 +108661,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 37.88,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.9,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-11-04T08:00:01.020Z",
       "id": "tencent/hy4",
@@ -106872,6 +108710,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "models.dev",
         "maxOutput": "models.dev",
@@ -106892,11 +108731,27 @@
       "retiredAt": null,
       "scores": [
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 74.9,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "proofbench",
           "score": 75,
           "source": "epoch.ai",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 37.88,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         }
       ],
@@ -106922,7 +108777,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 11.82,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 64.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4-flash",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-11-16T08:34:38.687Z",
       "id": "tencent/hy4-flash",
@@ -106954,6 +108826,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "models.dev",
         "maxOutput": "models.dev",
@@ -106966,12 +108839,30 @@
         "pricing.outputPerMTok": "models.dev",
         "releaseDate": "models.dev",
         "releaseDatePrecision": "models.dev",
+        "scores": "derived",
         "vendorId": "derived"
       },
       "releaseDate": "2026-11-16",
       "releaseDatePrecision": "day",
       "retiredAt": null,
-      "scores": [],
+      "scores": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 64.6,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4-flash",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 11.82,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        }
+      ],
       "slug": "tencent-hy4-flash",
       "trainingComputeFlop": null,
       "vendorId": "tencent"
@@ -106983,7 +108874,7 @@
         "eci": null,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 65.7,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -106994,7 +108885,32 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 65.7,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4-preview",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 19.09,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 64.3,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-08-31T10:07:26.393Z",
       "id": "tencent/hy4-preview",
@@ -107022,9 +108938,11 @@
         "outputPerMTok": 2.501
       },
       "provenance": {
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "license": "huggingface",
         "maxOutput": "models.dev",
@@ -107045,11 +108963,35 @@
       "retiredAt": null,
       "scores": [
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 64.3,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "proofbench",
           "score": 75,
           "source": "epoch.ai",
           "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "swe_bench_pro",
+          "score": 65.7,
+          "source": "models.dev",
+          "sourceUrl": "https://huggingface.co/tencent/Hy4-preview",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 19.09,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         }
       ],
@@ -107276,7 +109218,7 @@
         "eci": 148.46,
         "fiction_live": null,
         "gpqa_diamond": 88.26,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 89.88,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1409.99
@@ -107288,6 +109230,30 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 89.88,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 5,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "livebench_coding",
@@ -107362,6 +109328,7 @@
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -107450,6 +109417,14 @@
           "score": 29.43,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 5,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -107554,6 +109529,22 @@
           "score": 40.3,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 89.88,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 0,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -107749,6 +109740,14 @@
         },
         {
           "attribution": "third-party",
+          "league": "proofbench",
+          "score": 18,
+          "source": "epoch.ai",
+          "sourceUrl": "https://www.vals.ai/benchmarks/proof_bench",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simpleqa_verified",
           "score": 8.6,
           "source": "epoch.ai",
@@ -107839,7 +109838,7 @@
         "eci": 158.87,
         "fiction_live": null,
         "gpqa_diamond": null,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 97.66,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": null
@@ -107850,7 +109849,24 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 97.66,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 13.03,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1048576,
       "firstSeenAt": "2026-11-07T07:45:56.398Z",
       "id": "thinkingmachines/inkling-2-small",
@@ -107881,9 +109897,11 @@
       "provenance": {
         "benchmarks.arc_agi_2": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "knowledgeCutoff": "models.dev",
         "license": "huggingface",
@@ -107952,6 +109970,22 @@
           "source": "epoch.ai",
           "sourceUrl": "https://www.frontierswe.com/",
           "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 97.66,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 13.03,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
         }
       ],
       "slug": "thinkingmachines-inkling-2-small",
@@ -107977,6 +110011,14 @@
         "toolCall": true
       },
       "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 0.91,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
+          "unit": "pct"
+        },
         {
           "attribution": "third-party",
           "league": "webdev_arena_elo",
@@ -108138,6 +110180,14 @@
           "score": 19.1,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 0.91,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -112176,11 +114226,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 83.3,
+          "score": 15.68,
           "source": "models.dev",
-          "sourceUrl": "https://x.ai/news/grok-4-5",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -112563,11 +114613,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 83.3,
+          "score": 15.68,
           "source": "models.dev",
-          "sourceUrl": "https://x.ai/news/grok-4-5",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -112619,11 +114669,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 20.3,
+          "score": 26.49,
           "source": "models.dev",
-          "sourceUrl": "https://x.ai/news/grok-4-7",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -112982,11 +115032,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 20.3,
+          "score": 26.49,
           "source": "models.dev",
-          "sourceUrl": "https://x.ai/news/grok-4-7",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -113038,11 +115088,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 37.6,
+          "score": 38.79,
           "source": "models.dev",
-          "sourceUrl": "https://x.ai/news/grok-4-7",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -113401,11 +115451,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 37.6,
+          "score": 38.79,
           "source": "models.dev",
-          "sourceUrl": "https://x.ai/news/grok-4-7",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -115212,11 +117262,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 87.6,
+          "score": 16.06,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -115290,11 +117340,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 87.6,
+          "score": 16.06,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         }
       ],
@@ -115396,11 +117446,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 89.9,
+          "score": 26.97,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -115474,11 +117524,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 89.9,
+          "score": 26.97,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         }
       ],
@@ -117002,6 +119052,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 2.1,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 73.64,
@@ -117154,6 +119212,14 @@
           "score": 18.7,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 2.1,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -117389,6 +119455,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 18.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
+          "unit": "pct"
+        },
+        {
           "attribution": "third-party",
           "league": "livebench_coding",
           "score": 75.37,
@@ -117514,6 +119588,14 @@
           "score": 4.57,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "vendor-self-reported",
+          "league": "deepswe",
+          "score": 18.9,
+          "source": "models.dev",
+          "sourceUrl": "https://www.mercor.com/apex/oss-benchmarks/oss-deep-swe-leaderboard/",
           "unit": "pct"
         },
         {
@@ -117685,11 +119767,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 82.7,
+          "score": 4.59,
           "source": "models.dev",
-          "sourceUrl": "https://z.ai/blog/glm-5.2",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -118095,11 +120177,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 82.7,
+          "score": 4.59,
           "source": "models.dev",
-          "sourceUrl": "https://z.ai/blog/glm-5.2",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=3.0",
           "unit": "pct"
         },
         {
@@ -118207,7 +120289,7 @@
         "eci": 156.97,
         "fiction_live": null,
         "gpqa_diamond": 90.91,
-        "swe_bench_pro": null,
+        "swe_bench_pro": 95.6,
         "swe_bench_vendor": null,
         "swe_bench_verified": null,
         "webdev_arena_elo": 1614.45
@@ -118220,11 +120302,19 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
-          "league": "terminal_bench",
-          "score": 88.2,
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 95.6,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 41.82,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -118330,6 +120420,7 @@
         "benchmarks.aime": "epoch.ai",
         "benchmarks.eci": "epoch.ai",
         "benchmarks.gpqa_diamond": "epoch.ai",
+        "benchmarks.swe_bench_pro": "models.dev",
         "benchmarks.webdev_arena_elo": "epoch.ai",
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
@@ -118538,6 +120629,14 @@
           "unit": "pct"
         },
         {
+          "attribution": "third-party",
+          "league": "swe_bench_pro",
+          "score": 95.6,
+          "source": "models.dev",
+          "sourceUrl": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2",
+          "unit": "pct"
+        },
+        {
           "attribution": "vendor-self-reported",
           "league": "swe_marathon",
           "score": 42.5,
@@ -118546,11 +120645,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 88.2,
+          "score": 41.82,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.0",
           "unit": "pct"
         },
         {
@@ -118671,11 +120770,11 @@
       },
       "coding": [
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 84.3,
+          "score": 36.97,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -118955,11 +121054,11 @@
           "unit": "pct"
         },
         {
-          "attribution": "vendor-self-reported",
+          "attribution": "third-party",
           "league": "terminal_bench",
-          "score": 84.3,
+          "score": 36.97,
           "source": "models.dev",
-          "sourceUrl": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         },
         {
@@ -119281,7 +121380,16 @@
         "structuredOutput": null,
         "toolCall": true
       },
-      "coding": [],
+      "coding": [
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 44.24,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
+          "unit": "pct"
+        }
+      ],
       "contextWindow": 1000000,
       "firstSeenAt": "2026-11-23T09:45:42.983Z",
       "id": "zhipuai/glm-5.4",
@@ -119320,6 +121428,7 @@
         "capabilities.promptCaching": "derived",
         "capabilities.reasoning": "models.dev",
         "capabilities.toolCall": "models.dev",
+        "coding": "derived",
         "contextWindow": "models.dev",
         "maxOutput": "models.dev",
         "modalities": "models.dev",
@@ -119344,6 +121453,14 @@
           "score": 97.22,
           "source": "epoch.ai",
           "sourceUrl": "https://epoch.ai/benchmarks",
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "apex_agents",
+          "score": 62,
+          "source": "epoch.ai",
+          "sourceUrl": null,
           "unit": "pct"
         },
         {
@@ -119412,10 +121529,26 @@
         },
         {
           "attribution": "third-party",
+          "league": "posttrainbench",
+          "score": 32.07,
+          "source": "epoch.ai",
+          "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
           "league": "simpleqa_verified",
           "score": 37,
           "source": "epoch.ai",
           "sourceUrl": null,
+          "unit": "pct"
+        },
+        {
+          "attribution": "third-party",
+          "league": "terminal_bench",
+          "score": 44.24,
+          "source": "models.dev",
+          "sourceUrl": "https://www.tbench.ai/?efforts=all&version=4.1",
           "unit": "pct"
         }
       ],
@@ -119604,43 +121737,43 @@
   ],
   "sources": {
     "derived": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
       "note": "管线内推导的字段（规模档位、缓存能力、退役判定）",
       "ok": true
     },
     "epoch.ai": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
       "note": "ZIP 94 个条目；取到 7/7 个指标；编程赛制 9 个；全榜单 82 个；训练算力 351 行；去重后 445 个模型实体；合规拦截 1 个文件",
       "ok": true
     },
     "huggingface": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
-      "note": "请求 370 个开源模型，成功 369，失败 1",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
+      "note": "请求 372 个开源模型，成功 371，失败 1",
       "ok": true
     },
     "litellm": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
-      "note": "7585 条（对话类 5191 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
+      "note": "7601 条（对话类 5202 条）；用作新模型的第三方佐证，以及 models.dev 缺项时的定价/上下文兜底",
       "ok": true
     },
     "livebench": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
       "note": "Apache-2.0 / DATASHEET 明文「no copyrights on the data」。采用 6 个同期 release（2026-06-25, 2026-01-08, 2025-12-23, 2025-11-25, 2025-05-30, 2025-04-25）；跳过题目集换代前的 5 个（2024-06-24, 2024-07-26, 2024-08-31, 2024-11-25, 2025-04-02）——实测跨这个断点同一模型的 Coding 分中位差 27.6 分，不可同池。",
       "ok": true
     },
     "lmarena": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
       "note": "7/7 个分榜，共 367 条 Arena 分",
       "ok": true
     },
     "models.dev": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
-      "note": "models.json 703 条；api.json 330 provider / 10184 条；benchmarks[] 1233 条，已拦截 AA 血缘 190 条，非编程口径跳过 650 条",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
+      "note": "models.json 706 条；api.json 330 provider / 10189 条；benchmarks[] 1735 条，已拦截 AA 血缘 195 条，非编程口径跳过 897 条",
       "ok": true
     },
     "openrouter": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
-      "note": "472 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
+      "note": "473 条；已剔除 artificial_analysis 230 处（AA ToS 合规）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     },
     "override": {
@@ -119649,8 +121782,8 @@
       "ok": true
     },
     "vercel-gateway": {
-      "fetchedAt": "2026-12-17T07:45:57.226Z",
-      "note": "546 条（language 324 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
+      "fetchedAt": "2026-12-17T18:38:27.612Z",
+      "note": "548 条（language 326 条）；用于新模型发现、发布日期投票，以及 models.dev 缺项时的定价/上下文/模态兜底",
       "ok": true
     }
   },
@@ -120444,6 +122577,16 @@
       "motif": "dune",
       "name": "Sdaia",
       "nameZh": "SDAIA"
+    },
+    {
+      "accentColor": "#7c8da6",
+      "continent": "west",
+      "country": "ZZ",
+      "homepage": "https://platform.sensenova.cn",
+      "id": "sensenova",
+      "motif": "wanderer",
+      "name": "SenseNova (China)",
+      "nameZh": "SenseNova (China)"
     },
     {
       "accentColor": "#7c8da6",
