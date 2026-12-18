@@ -2,6 +2,56 @@
  {
   "newModels": [
    {
+    "id": "deepseek/deepseek-v4.1-flash-1214-fast",
+    "name": "Deepseek V4.1 Flash 1214 Fast",
+    "slug": "deepseek-deepseek-v4-1-flash-1214-fast",
+    "vendorZh": "深度求索"
+   },
+   {
+    "id": "literal-labs/whittle-9b",
+    "name": "Whittle 9B",
+    "slug": "literal-labs-whittle-9b",
+    "vendorZh": "Literal Labs"
+   },
+   {
+    "id": "tether/visionpsy2-850m",
+    "name": "VisionPsy2-850M",
+    "slug": "tether-visionpsy2-850m",
+    "vendorZh": "Tether"
+   }
+  ],
+  "retired": [
+   {
+    "id": "meta/muse-spark-1.2-contributor",
+    "name": "Muse Spark 1.2 Contributor",
+    "slug": "meta-muse-spark-1-2-contributor",
+    "vendorZh": "Meta"
+   },
+   {
+    "id": "meta/muse-spark-1.3-contributor",
+    "name": "Muse Spark 1.3 Contributor",
+    "slug": "meta-muse-spark-1-3-contributor",
+    "vendorZh": "Meta"
+   }
+  ],
+  "newVendors": [
+   {
+    "id": "literal-labs",
+    "nameZh": "Literal Labs"
+   },
+   {
+    "id": "tether",
+    "nameZh": "Tether"
+   }
+  ],
+  "flagships": [],
+  "champions": [],
+  "date": "2026-12-18T07:11:46.976Z",
+  "summary": "**新模型（3）**\n- Deepseek V4.1 Flash 1214 Fast · 深度求索\n- Whittle 9B · Literal Labs\n- VisionPsy2-850M · Tether\n**退役（2）**\n- Muse Spark 1.2 Contributor · Meta\n- Muse Spark 1.3 Contributor · Meta\n**新厂商（2）**\n- Literal Labs\n- Tether"
+ },
+ {
+  "newModels": [
+   {
     "id": "mistral/mistral-5-flash",
     "name": "Mistral 5 Flash",
     "slug": "mistral-mistral-5-flash",
